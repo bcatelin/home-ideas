@@ -1,0 +1,29 @@
+# --- Obsidian Specific ---
+# User's window layout, open tabs, etc. (machine-specific)
+.obsidian/workspace.json
+# Plugin-specific state
+.obsidian/last-update.json
+.obsidian/plugins/obsidian-git/data.json
+# Optional: Keep themes and plugins for consistency across machines,
+# but ignore them if you want a clean start everywhere.
+# .obsidian/plugins/
+# .obsidian/themes/
+
+# --- VSCodium / VS Code Specific ---
+.vscode/
+.history/
+*.log
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Backup/Temporary Files ---
+*.tmp
+*.bak
+
+# --- Common development (Recommended) ---
+node_modules/
+dist/
+build/
